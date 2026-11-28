@@ -1,26 +1,16 @@
-<p align="center">
-  </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DOMAIN-LOGISTICS%20OPERATIONS-0F172A?style=flat-square&labelColor=05080F&color=0284C7" alt="DOMAIN: LOGISTICS OPERATIONS" />
-  <img src="https://img.shields.io/badge/AUTOMATION-STRUCTURED%20TEMPLATES-0F172A?style=flat-square&labelColor=05080F&color=1E293B" alt="AUTOMATION: STRUCTURED TEMPLATES" />
-  <img src="https://img.shields.io/badge/VALIDATION-DETERMINISTIC%20RULES-0F172A?style=flat-square&labelColor=05080F&color=1E293B" alt="VALIDATION: DETERMINISTIC RULES" />
-  <img src="https://img.shields.io/badge/DOCUMENTATION-STEP-BY-STEP%20SPEC-0F172A?style=flat-square&labelColor=05080F&color=1E293B" alt="DOCUMENTATION: STEP-BY-STEP SPEC" />
-</p>
-
----
-
 # Excel maestro para maniobras de descarga
 
 Proyecto de Excel para registrar maniobras de descarga, trabajadores, pagos pendientes y pagos realizados.
 
 ## Archivos
 
-- `archivos/EJEMPLO LOBA - limpio para usar.xlsx`: version limpia, lista para empezar a capturar datos reales.
-- `archivos/EJEMPLO LOBA - version con datos de prueba.xlsx`: version con los datos de ejemplo originales para revisar como funciona.
-- `resumen_requisitos_automatizacion_excel.md`: resumen de lo que pidio el cliente y como se resolvio.
+- `archivos/EJEMPLO LOBA - limpio para usar.xlsx`: el Excel automatizado, en limpio y listo para empezar a capturar datos reales. Es el archivo que en mis notas llamo "automatizado".
+- `archivos/EJEMPLO LOBA - version con datos de prueba.xlsx`: el mismo Excel automatizado, pero con los datos de ejemplo originales para revisar como funciona.
+- `resumen_requisitos_automatizacion_excel.md`: notas de lo que pidio el cliente y como se resolvio.
 - `tutorial_uso_excel_maniobras.mp4`: video corto que explica donde capturar la maniobra y como revisar pendientes/resumen/ficha.
 - `tutorial_uso_excel_maniobras_con_capturas.mp4`: version del tutorial usando capturas reales del archivo Excel.
+
+Los archivos originales que me paso el cliente (el PDF de la ficha, la imagen del resumen, los audios y el EJEMPLO LOBA.xlsx original) no están en el repo; solo quedan estas notas y los dos Excel de arriba.
 
 ## Que hace el Excel
 

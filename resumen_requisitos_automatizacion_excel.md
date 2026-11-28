@@ -1,6 +1,14 @@
-# Resumen del proyecto: automatizacion de Excel para maniobras
+# Notas del encargo: automatizacion de Excel para maniobras
 
-## Archivos revisados
+Notas de trabajo de mayo 2026, a partir de lo que me pasó el cliente por
+audios y archivos. Los archivos originales no están en el repo, solo estas
+notas y los Excel de `archivos/`.
+
+## Archivos originales (no están en el repo)
+
+Esto es lo que me pasó el cliente. Los archivos quedaron fuera del repo
+porque son material suyo; aquí queda solo lo que decían y para qué sirvió
+cada uno:
 
 - `ficha_maniobra_descarga_soya_37.pdf`: ejemplo de ficha de maniobra de descarga. Es la maniobra 37, producto soya, fecha 27/04/26, horario 17:30-20:30, 43.5 toneladas, pago total 3,480, 9 colaboradores, 380 por colaborador.
 - `resumen_importes_recibidos_trabajadores.jpg`: tabla resumen de importes recibidos por trabajador, con total general de 10,930.
@@ -15,9 +23,11 @@
 - `audio_09_resumen_deuda_y_maniobras_por_trabajador.ogg`: confirma que quiere ver cuanto debe y cuantas maniobras no ha pagado por trabajador, y tambien cuanto pago y en cuantas maniobras estuvo.
 - `EJEMPLO LOBA.xlsx`: archivo de ejemplo con 2 hojas. `Criterios` contiene productos y tarifas por horario. `EJEMPLO` contiene fichas de maniobra con formato parecido al PDF y ejemplos de trabajadores/importes.
 
+Dos cosas quedaron a medias por el audio: algunas frases del audio 1 no se entienden bien por el ruido, y en el audio 5 no quedó 100% claro si los trabajadores ven la versión resumida o solo fecha, hora, producto y toneladas/importe. En el Excel quedó la versión segura: los trabajadores solo ven fecha, hora, producto, toneladas/importe, sin los cálculos.
+
 ## Lo que necesita el Excel
 
-Tu amigo quiere un Excel para controlar pagos de maniobras de descarga.
+El cliente quiere un Excel para controlar pagos de maniobras de descarga.
 
 Cada maniobra debe registrar:
 
@@ -58,27 +68,21 @@ Cada maniobra debe registrar:
 - Evitar copiar y pegar manualmente datos para hacer tablas dinamicas.
 - Generar una ficha resumida para trabajadores, ocultando calculos internos.
 
-## Audios con partes dudosas
+## Qué se hizo
 
-- `audio_01_intro_ejemplo_ficha_trabajadores.ogg`: se entiende la idea general, pero algunas frases iniciales no son claras por ruido/cansancio.
-- `audio_04_comentario_caminadora_audio_corto.ogg`: no parece relevante al Excel.
-- `audio_05_vista_trabajadores_fecha_producto.ogg`: hay una frase dudosa donde parece decir que muestra "version resumida"; lo seguro es que los trabajadores solo ven fecha, hora, producto, toneladas/importe y no todo el calculo.
-- `audio_06_regla_carlos_salas_y_reportes.ogg`: la idea principal se entiende bien: Carlos Salas recibe 100 extra por maniobra y quiere reportes de pendientes/pagado por persona.
+Se hizo un Excel maestro con estas hojas:
 
-## Conclusion
+- `Inicio`: guia corta de uso.
+- `Criterios`: productos y tarifas editables.
+- `Trabajadores`: lista editable de trabajadores.
+- `Maniobras`: registro principal con total por maniobra.
+- `Detalle_Pagos`: control por trabajador, importe manual, extra manual, pagado o pendiente.
+- `Pendientes`: suma cuanto se debe por trabajador y cuantas maniobras pendientes tiene.
+- `Resumen`: resumen por trabajador con filtro por fechas.
+- `Ficha`: hoja imprimible tipo PDF para seleccionar una maniobra y mostrar participantes/importes.
+- `EJEMPLO`: hoja original conservada como referencia.
 
-Si se puede hacer. Lo ideal seria crear un archivo Excel con hojas para:
-
-- Catalogo de productos y tarifas.
-- Catalogo de trabajadores.
-- Registro de maniobras.
-- Detalle de trabajadores por maniobra.
-- Pagos pendientes.
-- Resumen mensual.
-- Resumen global.
-- Ficha imprimible o exportable para trabajadores.
-
-## Confirmacion del audio nuevo
+## Lo que confirmó el cliente después
 
 La idea mas clara es hacer un Excel maestro:
 
@@ -92,7 +96,10 @@ La idea mas clara es hacer un Excel maestro:
 - Debe mostrar historial/resumen por trabajador: cuanto se pago y en cuantas maniobras estuvo.
 - Debe poder filtrarse por mes o por rango de fechas.
 
-## Revision del archivo EJEMPLO LOBA.xlsx
+## Revisión del EJEMPLO LOBA.xlsx original
+
+Ese archivo original (2 hojas) no está en el repo; el que quedó es el
+automatizado, ver abajo.
 
 El archivo ya trae una base util:
 
@@ -113,9 +120,12 @@ El archivo ya trae una base util:
 
 Con este archivo si se puede construir lo que pide. Lo recomendable es convertirlo en un Excel maestro con tablas de captura y reportes, manteniendo una hoja de ficha imprimible como la que ya tiene.
 
-## Archivo generado
+## El archivo automatizado
 
-Se creo `EJEMPLO LOBA - automatizado.xlsx` trabajando sobre `EJEMPLO LOBA.xlsx`.
+Se creo el Excel automatizado trabajando sobre `EJEMPLO LOBA.xlsx`. En el
+repo quedó guardado como `archivos/EJEMPLO LOBA - limpio para usar.xlsx`
+(ese es el automatizado, en limpio); `archivos/EJEMPLO LOBA - version con
+datos de prueba.xlsx` es el mismo archivo con datos de ejemplo.
 
 Incluye:
 
